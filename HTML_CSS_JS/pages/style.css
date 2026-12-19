@@ -184,9 +184,12 @@ section h2{
   gap: 1rem;
 }
  .products .card{
-  box-shadow: 0 3px 5px #c7c6c6;
+  box-shadow: 0 3px 5px #9d3939;
   border-radius: 15px;
-  background-color: white;
+  background-color: #f3e4e4;
+
+
+  
   transition: all ease 0.3s;
 } 
 .products .card:hover{
